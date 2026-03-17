@@ -1,0 +1,5 @@
+{
+  "name": "Grandmaster Chess",
+  "description": "A professional-grade Chess application featuring a Minimax AI opponent, move history, and a classic wood-themed interface.",
+  "requestFramePermissions": []
+}
